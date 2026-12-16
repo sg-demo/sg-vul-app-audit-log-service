@@ -2,7 +2,7 @@
 # Service: audit-log-service
 # Owner: team-security
 # FROM eclipse-temurin:17-jre
-FROM eclipse-temurin:17-jdk
+FROM eclipse-temurin:17.0.21.1_2-jdk
 LABEL org.opencontainers.image.title="audit-log-service-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
